@@ -1,0 +1,82 @@
+/* 1. VARIABLES BÁSICAS */
+:root {
+    --accent-purple: #8B5FBF;
+    --accent-gold: #D4AF37;
+    --primary-dark: #2D3748;
+    --text-muted: #718096;
+    --bg-light: #F7FAFC;
+}
+
+/* 2. ESTILOS GLOBALES */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff;
+    color: var(--primary-dark);
+}
+
+.section-title {
+    color: var(--accent-purple);
+    font-weight: 700;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+/* 3. NAVEGACIÓN */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    background: white !important;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: var(--accent-purple) !important;
+}
+
+.logo-img {
+    height: 45px;
+    margin-right: 10px;
+}
+
+/* 4. TARJETAS DE PERFUMES (CARDS) */
+.producto-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+    height: 100%;
+}
+
+.producto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+}
+
+.perfume-img {
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px 12px 0 0;
+    background-color: var(--bg-light);
+}
+
+.price {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--accent-purple);
+}
+
+/* 5. BOTONES */
+.btn-primary {
+    background-color: var(--accent-purple);
+    border-color: var(--accent-purple);
+}
+
+.btn-primary:hover {
+    background-color: #7a4fa8;
+    border-color: #7a4fa8;
+}
+
+/* 6. RESPONSIVE BÁSICO (REQUISITO SENA) */
+@media (max-width: 768px) {
+    .hero-title { font-size: 1.8rem; }
+    .perfume-img { height: 180px; }
+    .container { padding: 1rem; }
+}
